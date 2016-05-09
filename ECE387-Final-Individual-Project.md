@@ -22,10 +22,14 @@ Here is some features for EZO pH circuit
  * Data format is ASCII                                                                                                 
 
 ## How much i cost in this system?
-* 121
-
-
-
+ * pH Sensor Kit - $129.95
+ * SparkFun Serial Enabled 16x2 LCD - White on Black 3.3V - $24.95
+ * Temperature Sensor - Waterproof(DS18B20) - $9.95
+ * Push Button - $1.05
+ * 9V Snap Connector - $1.25
+ * 9V Alkaline Battery - $1.95
+ (not include Arduino UNO)
+Total = $167.85
 
 ## System SetUp
 ![](http://a3.qpic.cn/psb?/V10WyXns3cMbV7/BFehWk1BcyGm2FDLxxAT9*yAmMVCH0iXPxxoYXowoPA!/b/dIsBAAAAAAAA&bo=VQOAAkAGsAQFCA0!&rf=viewer_4)
