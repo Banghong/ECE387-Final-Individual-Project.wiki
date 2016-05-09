@@ -8,9 +8,9 @@ To be honest, the reason why i did this embedded system is because my father. My
 ## Why i choice this pH circuit?:
 The Atlas Scientific EZO pH circuit is a very sensitive device. This sensitivity is what
 gives the pH circuit its accuracy. This also means that the pH circuit is capable of reading
-micro-voltages that are bleeding into the water from unnatural sources such as pumps,
-solenoid valves or other sensors. 
+micro-voltages that are bleeding into the water from unnatural sources such as pumps or other sensors. 
 
+Here is some features for EZO pH circuit
 **Features:**                                                                                                                                
  • Full range pH reading from .001 to 14.000                                                                                                                     
  • Accurate pH readings down to the thousands place (+/- 0.02)                                                                                                 
