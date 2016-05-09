@@ -19,8 +19,9 @@ Here is some features for EZO pH circuit
  * Flexible calibration protocol supports single point, 2 point, or 3 point calibration                                                                                                 
  * Calibration required only once per year with Atlas Scientific pH probe                                                                                                 
  * Single reading or continuous reading modes                                                                                                 
- * Data format is ASCII                                                                                                 
-## How to build up this chip?
+ * Data format is ASCII     
+                                                                                            
+## How to build up this circuit?
 ![](http://a2.qpic.cn/psb?/V10WyXns3cMbV7/DTwusNNVmnridJVQ4Q6pGJMwgvpviEIe.jomWW3kA5I!/b/dAkBAAAAAAAA&bo=HwMAAgAAAAADBzw!&rf=viewer_4)
 
 
