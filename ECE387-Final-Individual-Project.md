@@ -20,6 +20,9 @@ Here is some features for EZO pH circuit
  * Calibration required only once per year with Atlas Scientific pH probe                                                                                                 
  * Single reading or continuous reading modes                                                                                                 
  * Data format is ASCII                                                                                                 
+## How to build up this chip?
+![](http://a2.qpic.cn/psb?/V10WyXns3cMbV7/DTwusNNVmnridJVQ4Q6pGJMwgvpviEIe.jomWW3kA5I!/b/dAkBAAAAAAAA&bo=HwMAAgAAAAADBzw!&rf=viewer_4)
+
 
 ## How much i cost in this system?
  * pH Sensor Kit - $129.95
