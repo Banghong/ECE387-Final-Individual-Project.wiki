@@ -12,13 +12,13 @@ micro-voltages that are bleeding into the water from unnatural sources such as p
 solenoid valves or other sensors. 
 
 Features:                                                                                                                                
-• Full range pH reading from .001 to 14.000
-• Accurate pH readings down to the thousands place (+/- 0.02)
-• Temperature dependent or temperature independent readings
-• Flexible calibration protocol supports single point, 2 point, or 3 point calibration
-• Calibration required only once per year with Atlas Scientific pH probe
-• Single reading or continuous reading modes
-• Data format is ASCII
+• Full range pH reading from .001 to 14.000                                                                                                                     
+• Accurate pH readings down to the thousands place (+/- 0.02)                                                                                                 
+• Temperature dependent or temperature independent readings                                                                                                 
+• Flexible calibration protocol supports single point, 2 point, or 3 point calibration                                                                                                 
+• Calibration required only once per year with Atlas Scientific pH probe                                                                                                 
+• Single reading or continuous reading modes                                                                                                 
+• Data format is ASCII                                                                                                 
 
 
 ## Citations/References:
