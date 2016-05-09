@@ -11,7 +11,7 @@ gives the pH circuit its accuracy. This also means that the pH circuit is capabl
 micro-voltages that are bleeding into the water from unnatural sources such as pumps,
 solenoid valves or other sensors. 
 
-Features:
+Features:                                                                                                                                
 • Full range pH reading from .001 to 14.000
 • Accurate pH readings down to the thousands place (+/- 0.02)
 • Temperature dependent or temperature independent readings
