@@ -21,6 +21,12 @@ Here is some features for EZO pH circuit
  • Single reading or continuous reading modes                                                                                                 
  • Data format is ASCII                                                                                                 
 
+## How much i cost in this system?
+* 121
+
+
+
+
 ## System SetUp
 ![](http://a3.qpic.cn/psb?/V10WyXns3cMbV7/BFehWk1BcyGm2FDLxxAT9*yAmMVCH0iXPxxoYXowoPA!/b/dIsBAAAAAAAA&bo=VQOAAkAGsAQFCA0!&rf=viewer_4)
 ## Citations/References:
