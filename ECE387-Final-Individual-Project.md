@@ -5,7 +5,24 @@ Welcome to the ECE387-Final-Individual-Project wiki!
 ## Why i want to do this?
 To be honest, the reason why i did this embedded system is because my father. My father love fish and cat, he has an medium size aquaponics system at home. And as you know, aquaponics system is racing and farming fish for consumption which is a miniature ecosystem and as with any ecosystem, you must make sure each element is in-balance. If anyone element gets off, the whole system could become unequalized. Thus it is important to measure elements such as temperature, nitrate levels and pH. So i decided to build this embedded system to my father and i think this could be a little achievement that i can show up to my parents...
 
+## Why i choice this pH circuit?:
+The Atlas Scientific EZO pH circuit is a very sensitive device. This sensitivity is what
+gives the pH circuit its accuracy. This also means that the pH circuit is capable of reading
+micro-voltages that are bleeding into the water from unnatural sources such as pumps,
+solenoid valves or other sensors. 
 
+Features
+• Full range pH reading from .001 to 14.000
+• Accurate pH readings down to the
+thousands place (+/- 0.02)
+• Temperature dependent or temperature
+independent readings
+• Flexible calibration protocol supports single point,
+2 point, or 3 point calibration
+• Calibration required only once per year with
+Atlas Scientific pH probe
+• Single reading or continuous reading modes
+• Data format is ASCII
 
 
 ## Citations/References:
