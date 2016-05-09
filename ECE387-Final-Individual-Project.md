@@ -22,4 +22,4 @@ http://playground.arduino.cc/Learning/OneWire
 
 http://www.all-about-ph.com/nonglass-ph-electrode.html
 
-https://www.arduino.cc/
+http://www.sparkyswidgets.com/portfolio-item/diy-ph-meter/
