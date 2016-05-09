@@ -23,7 +23,15 @@ Here is some features for EZO pH circuit
                                                                                             
 ## How to build up this circuit?
 ![](http://a2.qpic.cn/psb?/V10WyXns3cMbV7/DTwusNNVmnridJVQ4Q6pGJMwgvpviEIe.jomWW3kA5I!/b/dAkBAAAAAAAA&bo=HwMAAgAAAAADBzw!&rf=viewer_4)
-
+**Pin Out**
+**GND** Return for the DC power supply
+**Vcc** Operate on 3.3V-5.5V
+**TX**  The default state is UART mode.In UART mode, this pin acts as the transmit (TX) line.
+The default baud rate is 38400, 8 bits, no parity, no flow control, one stop bit. 
+**RX**  The default state is UART mode.In UART mode, this pin acts as the receive (RX) line.
+**PRB** This pin connects to the output lead of a pH probe/sensor/electrode 
+**OGND**This pin connects to the ground lead of a pH probe/sensor/electrode
+(This pin is not ground.)
 
 ## How much i cost in this system?
  * pH Sensor Kit - $129.95
